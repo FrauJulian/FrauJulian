@@ -1,50 +1,68 @@
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Julian%20Lechner&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
-<h1 align="center">Hallo! 👋 I'm Julian Lechner</h1>
-<p align="center">📍 Austria, Vienna</p>
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=fraujulian">
+    <img src="https://komarev.com/ghpvc/?username=fraujulian&label=Profile%20views&color=0e75b6&style=flat" alt="fraujulian" />
+  </a>
+</p>
 
-<br>
+## 🏗️ Currently working on
 
-<h3 align="center">A young full-stack software developer from Austria.</h3>
+- [SobIT GmbH](https://sobit.at/) projects — the main company I work for. We develop software for the healthcare sector across Austria.
+- [SynHost](https://synhost.de/) — a hosting company based in Central Europe for private and business customers.
+- [SynRadio](https://www.synradio.de/) — an online radio hosted with laut.fm. It is a fun side project by a friend and me.
+- [Discord Audio Stream](https://www.npmjs.com/package/discord-audio-stream) — my own Discord audio streaming library, specialized for 24/7 audio streaming and handling the background work for you.
+- [Tauchertreff Mostviertel](https://tauchertreff-mostviertel.at/) — a local association that I support with their digital presence.
 
-<br>
+## 🧠 My focus areas
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=fraujulian&label=Profile%20views&color=0e75b6&style=flat" alt="fraujulian" /> </p>
+- Cybersecurity and privacy
+- Performant, human-readable code
 
-<br>
+👨‍💻 Learn more about me on [my website](https://fraujulian.xyz/)!
 
-- 🩺 I'm currently working on [SobIT GmbH](https://sobit.at/) projects!
-- 💻 I'm currently working on [SynHost](https://synhost.de/)!
-- 🎶 I'm currently working on [SynRadio](https://www.synradio.de/)!
-- 🎧 I'm currently working on [Discord Audio Stream](https://www.npmjs.com/package/discord-audio-stream)!
-- 🤿 I'm currently working on [Tauchertreff-Mostviertel](https://tauchertreff-mostviertel.at/)!
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/fraujulian">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=fraujulian&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="fraujulian's GitHub Stats" />
+  </a>
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=fraujulian&theme=radical&radius=10" alt="fraujulian's Activity Graph" />
+</p>
 
-👨‍💻 All information are available at [my Website](https://www.fraujulian.xyz/)!
+## 🛠️ Languages & Frameworks & Tools
 
-<br>
-
-<h2 align="center">🧰 Languages | Frameworks | Tools 🧰</h2>
 <div align="center">
-  <br>
-  <img src="https://skillicons.dev/icons?i=discord,stackoverflow,github,git,vscode,webstorm,rider,idea,linux,ubuntu,debian,cs,dotnet,html,css"> 
-  <br>
-  <img src="https://skillicons.dev/icons?i=,js,ts,nodejs,npm,express,angular,discordjs,mysql,sqlite,docker,nginx,azure,bash"/> <br>
+  <img src="https://skillicons.dev/icons?i=github,gitlab,discord,linkedin,cloudflare,grafana,visualstudio,idea,rider,webstorm,bots,ai"> <br>
+  <img src="https://skillicons.dev/icons?i=git,linux,ubuntu,kali,nix,windows,npm,raspberrypi,docker"> <br>
+  <img src="https://skillicons.dev/icons?i=html,css,cs,bash,java,powershell,ts,js"> <br>
+  <img src="https://skillicons.dev/icons?i=dotnet,discordjs,angular,express,nginx,nodejs"> <br>
+  <img src="https://skillicons.dev/icons?i=redis,sqlite,mysql,mssql"> <br>
 </div>
 
-<br>
+## 🔗 Connect with Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/julianlechner2009/">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
+  </a>&nbsp;
+  <a href="https://wa.me/616609254001">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
+  </a>&nbsp;
+  <a href="mailto:fraujulian@lechner.top">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
+  </a>&nbsp;
+  <a href="https://fraujulian.xyz/">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
+  </a>
+</p>
 
-<h2 align="center">📊 Stats 📊</h2>
-<h4 align="center">Include non-public projects.</h4>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
+
+<p align="center"><a href='https://ko-fi.com/E1E21HNLDS' target='_blank'><img height='36' style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a></p>
+
 <div align="center">
-  <br>
-  <p><img src="https://github-readme-stats-git-main-fraujulians-projects.vercel.app/api/top-langs?username=fraujulian&show_icons=true&langs_count=10&exclude_repo=github-readme-stats,github-readme-streak-stats&locale=en&layout=donut-vertical&theme=tokyonight" alt="fraujulian" /></p>
-  <br>
-  <p><img src="https://github-readme-stats-git-main-fraujulians-projects.vercel.app/api?username=fraujulian&show_icons=true&locale=en&theme=tokyonight" alt="fraujulian" /></p>
-  <br>
-  <p><img src="https://github-readme-streak-stats-opal-theta-98.vercel.app/?user=fraujulian&&theme=tokyonight" alt="fraujulian" /></p>
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Bottom Line" width="100%" />
 </div>
-
-<br>
-<br>
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1E21HNLDS)
